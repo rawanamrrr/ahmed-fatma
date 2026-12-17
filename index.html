@@ -434,11 +434,13 @@
   .photos-btn:active { transform: scale(.97); }
   .photos-btn svg { width: 4cqw; height: 4cqw; flex: 0 0 auto; }
 
-  /* entrance */
-  .invite { animation: fade 1.2s ease both; }
-  @keyframes fade { from { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .invite { animation: none; } }
+  /* entrance: the whole invitation stays hidden until its background art and
+     fonts have loaded, so text never shows on an empty page; then it fades in */
+  .invite { transition: opacity 1.2s ease; }
+  html.wait-bg .invite { opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { .invite { transition: none; } }
 </style>
+<script>document.documentElement.classList.add("wait-bg");</script>
 </head>
 <body>
 <!-- ================= MUSIC ================= -->
@@ -703,6 +705,46 @@
     <p class="rights" data-i18n="credit.rights">&copy; 2026 All rights reserved</p>
   </footer>
 </main>
+<script>
+  // Reveal the invitation only once the background images (and fonts) are ready.
+  (function () {
+    var root = document.documentElement;
+    function reveal() { root.classList.remove("wait-bg"); }
+    function imgReady(src) {
+      return new Promise(function (done) {
+        var img = new Image();
+        img.onload = img.onerror = function () {
+          if (img.decode) img.decode().then(done, done); else done();
+        };
+        img.src = src;
+      });
+    }
+    // Arabic letters live in separate font files that the browser only fetches
+    // when Arabic text first appears, which made the language switch flash a
+    // fallback font. Fetch them now, in the background, so the switch is instant.
+    var AR_SAMPLE = "أحمد وفاطمة يتشرفان بدعوتكم ٠١٢٣٤٥٦٧٨٩";
+    window.arabicFontsReady = document.fonts
+      ? Promise.all([
+          "400 16px Amiri", "700 16px Amiri", "italic 400 16px Amiri",
+          "400 16px Tajawal", "500 16px Tajawal", "700 16px Tajawal"
+        ].map(function (f) { return document.fonts.load(f, AR_SAMPLE).catch(function () {}); }))
+      : Promise.resolve();
+    var startsArabic = false;
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      startsArabic = q ? q === "ar" : localStorage.getItem("lang") === "ar";
+    } catch (e) {}
+    var waits = [
+      imgReady("assets/bg-top.webp"),
+      imgReady("assets/bg-bottom.webp"),
+      imgReady("assets/rsvp-frame.webp"),
+      document.fonts ? document.fonts.ready : Promise.resolve(),
+      startsArabic ? window.arabicFontsReady : Promise.resolve()
+    ];
+    Promise.all(waits).then(reveal);
+    setTimeout(reveal, 8000); // never leave the page blank on a very slow connection
+  })();
+</script>
 
 <script>
   // ===== Music: plays when the link opens =====
@@ -894,7 +936,14 @@
   };
 
   document.querySelectorAll("[data-lang-btn]").forEach(btn => {
-    btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang-btn")));
+    btn.addEventListener("click", () => {
+      const lang = btn.getAttribute("data-lang-btn");
+      if (lang !== "ar" || !window.arabicFontsReady) { applyLang(lang); return; }
+      // switch only once the Arabic fonts are ready (they're normally already
+      // loaded by now); give up waiting after 3s rather than ignore the click
+      Promise.race([window.arabicFontsReady, new Promise(r => setTimeout(r, 3000))])
+        .then(() => applyLang(lang));
+    });
   });
   applyLang(currentLang);
 </script>
