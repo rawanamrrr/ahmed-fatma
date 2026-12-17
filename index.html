@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#f4e3d1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Marcellus&family=Tajawal:wght@400;500;700&family=Tenor+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Amiri:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Marcellus&family=Tajawal:wght@400;500;700&family=Tenor+Sans&display=swap" rel="stylesheet">
 <style>
   :root {
     --ink: #421216;      /* main text colour (deep espresso-burgundy) */
@@ -79,22 +79,29 @@
   /* ---------- Monogram ---------- */
   /* the monogram shape comes from assets/monogram.png (transparent PNG), painted in --accent */
   .mono {
-    aspect-ratio: 597 / 1144;
-    background: var(--accent);
+    aspect-ratio: 465 / 1128;
+    /* soft ink gradient so the strokes read like calligraphy, not a flat stamp */
+    background: linear-gradient(160deg,
+      color-mix(in srgb, var(--accent) 78%, #c98a5a) 0%,
+      var(--accent) 45%,
+      color-mix(in srgb, var(--accent) 80%, #000) 100%);
     -webkit-mask: url("assets/monogram.png") center / contain no-repeat;
             mask: url("assets/monogram.png") center / contain no-repeat;
   }
 
   /* ---------- Hero ---------- */
-  .hero .mono { height: 17cqw; margin-top: 0; }
+  .hero .mono { height: 20cqw; margin-top: 0; }
   .names {
-    display: flex; align-items: center; justify-content: center; gap: .9cqw;
+    display: flex; align-items: center; justify-content: center; gap: 1.2cqw;
     margin-top: 2.8cqw;
     white-space: nowrap;
   }
   .names .person { display: flex; flex-direction: column; align-items: center; }
-  .names .first { font-family: "Great Vibes", cursive; font-size: 5.1cqw; line-height: 1.05; }
-  .names .amp   { font-family: "Great Vibes", cursive; font-size: 4.2cqw; margin-top: .3cqw; }
+  .names .first { font-family: "Parisienne", "Great Vibes", cursive; font-size: 5.2cqw; line-height: 1.05; }
+  .names .amp   { font-family: "Parisienne", "Great Vibes", cursive; font-size: 4.3cqw; margin-top: .3cqw; }
+  /* Parisienne has no bold weight: a thin outline in the text colour thickens the strokes */
+  html[lang="en"] .names .first,
+  html[lang="en"] .names .amp { -webkit-text-stroke: .045em currentColor; paint-order: stroke fill; }
   .hero .intro   { font-size: 2.65cqw; line-height: 1.25; margin-top: 5cqw; }
   .hero .occasion{ font-size: 3.6cqw;  line-height: 1.15; margin-top: 5.5cqw; }
   .hero .date    { font-size: 3.5cqw;  line-height: 1.35; margin-top: 5cqw; }
@@ -235,17 +242,14 @@
     padding: 3.5cqw 14.5cqw 2cqw;
     text-align: center;
   }
+  /* Eight-point star ornament with dotted rules that fade out */
   .rsvp-divider {
-    display: flex; align-items: center; justify-content: center; gap: 2.8cqw;
-    margin: 0 auto 4cqw; width: 78%;
+    margin: 0 auto 4.5cqw; width: 88%;
     color: var(--accent);
   }
-  .rsvp-divider::before,
-  .rsvp-divider::after {
-    content: ""; flex: 1; height: 1px;
-    background: linear-gradient(to right, transparent, rgba(97, 13, 20, .38), transparent);
-  }
-  .rsvp-divider svg { width: 4.2cqw; height: 4.2cqw; flex: 0 0 auto; }
+  .rsvp-divider svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .rsvp-divider .dots { stroke: url(#ruleFade); stroke-width: 1.6; stroke-dasharray: 0 6; }
+  .rsvp-divider .fill { fill: currentColor; stroke: none; }
   .rsvp-card {
     position: relative; z-index: 1;
     background: transparent;
@@ -455,7 +459,7 @@
 </button>
 <main class="invite">
  <div class="art art-top">
-  <img class="bg" src="assets/bg-top.webp" alt="" width="1920" height="7992">
+  <img class="bg" src="assets/bg-top.webp" alt="" width="1080" height="4496" fetchpriority="high" decoding="async">
 
   <!-- ================= HERO ================= -->
   <section class="block hero" style="--y:296; --x0:148; --x1:332">
@@ -532,8 +536,31 @@
   <!-- ================= RSVP (before the couple towers) ================= -->
   <section class="rsvp-wrap" aria-labelledby="rsvpHeading">
     <div class="rsvp-divider" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z"/>
+      <svg viewBox="0 0 300 36" fill="none" stroke="currentColor" stroke-linecap="round">
+        <defs>
+          <linearGradient id="ruleFade" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="276" y2="0">
+            <stop offset="0" stop-color="currentColor" stop-opacity="0"/>
+            <stop offset=".3" stop-color="currentColor"/>
+            <stop offset=".7" stop-color="currentColor"/>
+            <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- dotted rules -->
+        <path class="dots" d="M134 18H30M166 18H270"/>
+        <!-- large eight-point star: outline with a solid star inside -->
+        <g transform="translate(150 18)">
+          <rect x="-10" y="-10" width="20" height="20" stroke-width="1.3"/>
+          <rect x="-10" y="-10" width="20" height="20" stroke-width="1.3" transform="rotate(45)"/>
+          <g class="fill">
+            <rect x="-5" y="-5" width="10" height="10"/>
+            <rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/>
+          </g>
+        </g>
+        <!-- small side stars -->
+        <g class="fill">
+          <g transform="translate(112 18)"><rect x="-3.5" y="-3.5" width="7" height="7"/><rect x="-3.5" y="-3.5" width="7" height="7" transform="rotate(45)"/></g>
+          <g transform="translate(188 18)"><rect x="-3.5" y="-3.5" width="7" height="7"/><rect x="-3.5" y="-3.5" width="7" height="7" transform="rotate(45)"/></g>
+        </g>
       </svg>
     </div>
 
@@ -603,8 +630,31 @@
   <!-- ================= SHARE PHOTOS (DRIVE LINK + QR) ================= -->
   <section class="photos-wrap" aria-labelledby="photosHeading">
     <div class="rsvp-divider" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z"/>
+      <svg viewBox="0 0 300 36" fill="none" stroke="currentColor" stroke-linecap="round">
+        <defs>
+          <linearGradient id="ruleFade" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="276" y2="0">
+            <stop offset="0" stop-color="currentColor" stop-opacity="0"/>
+            <stop offset=".3" stop-color="currentColor"/>
+            <stop offset=".7" stop-color="currentColor"/>
+            <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- dotted rules -->
+        <path class="dots" d="M134 18H30M166 18H270"/>
+        <!-- large eight-point star: outline with a solid star inside -->
+        <g transform="translate(150 18)">
+          <rect x="-10" y="-10" width="20" height="20" stroke-width="1.3"/>
+          <rect x="-10" y="-10" width="20" height="20" stroke-width="1.3" transform="rotate(45)"/>
+          <g class="fill">
+            <rect x="-5" y="-5" width="10" height="10"/>
+            <rect x="-5" y="-5" width="10" height="10" transform="rotate(45)"/>
+          </g>
+        </g>
+        <!-- small side stars -->
+        <g class="fill">
+          <g transform="translate(112 18)"><rect x="-3.5" y="-3.5" width="7" height="7"/><rect x="-3.5" y="-3.5" width="7" height="7" transform="rotate(45)"/></g>
+          <g transform="translate(188 18)"><rect x="-3.5" y="-3.5" width="7" height="7"/><rect x="-3.5" y="-3.5" width="7" height="7" transform="rotate(45)"/></g>
+        </g>
       </svg>
     </div>
 
@@ -634,10 +684,10 @@
   </section>
 
  <div class="art art-bot">
-  <img class="bg" src="assets/bg-bottom.webp" alt="" width="1920" height="2848">
+  <img class="bg" src="assets/bg-bottom.webp" alt="" width="1080" height="1602" decoding="async">
 
   <!-- ================= COUPLE PHOTO ================= -->
-  <img class="photo" src="assets/couple.png" alt="Ahmed and Fatma">
+  <img class="photo" src="assets/couple.png" alt="Ahmed and Fatma" width="640" height="767" decoding="async">
 
   <!-- ================= FOOTER MONOGRAM ================= -->
   <div class="sun">

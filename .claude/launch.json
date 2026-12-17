@@ -3,7 +3,7 @@
   "configurations": [
     {
       "name": "invite",
-      "runtimeExecutable": "C:/Users/hanar/AppData/Local/Programs/Python/Python313/python.exe",
+      "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "5500"],
       "port": 5500
     }
