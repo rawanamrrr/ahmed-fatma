@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed &amp; Fatma</title>
+<meta name="description" content="You're invited to the Katb Ketab & Mini Wedding of Ahmed & Fatma — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
+<link rel="canonical" href="https://ahmed-fatma.digitivaa.com/">
+
+<!-- ===== Link preview (WhatsApp, Facebook, Instagram, iMessage, X…) ===== -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmed-fatma.digitivaa.com/">
+<meta property="og:site_name" content="Ahmed &amp; Fatma">
+<meta property="og:title" content="You're Invited 💍 Ahmed &amp; Fatma's Katb Ketab &amp; Mini Wedding">
+<meta property="og:description" content="Join us to celebrate our Katb Ketab & Mini Wedding — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
+<meta property="og:image" content="https://ahmed-fatma.digitivaa.com/assets/preview.jpeg">
+<meta property="og:image:secure_url" content="https://ahmed-fatma.digitivaa.com/assets/preview.jpeg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1056">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:alt" content="Ahmed &amp; Fatma Katb Ketab &amp; Mini Wedding invitation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="You're Invited 💍 Ahmed &amp; Fatma's Katb Ketab &amp; Mini Wedding">
+<meta name="twitter:description" content="Join us to celebrate our Katb Ketab & Mini Wedding — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
+<meta name="twitter:image" content="https://ahmed-fatma.digitivaa.com/assets/preview.jpeg">
+<meta name="theme-color" content="#f4e3d1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Marcellus&family=Tajawal:wght@400;500;700&family=Tenor+Sans&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #421216;      /* main text colour (deep espresso-burgundy) */
+    --accent: #610d14;   /* button + monogram colour (Ghurnata burgundy) */
+    --btn-text: #f4e3d1; /* warm Ghurnata parchment beige */
+    --gold: #c8a878;
+    --parchment: #f4e3d1;
+    --paper: #faf4eb;
+    /* top artwork is 480 x 1998, bottom artwork is 480 x 712 */
+    --H-top: 1998;
+    --H-bot: 712;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #e8d4bc; }
+  body { display: flex; justify-content: center; min-height: 100vh; color: var(--ink); }
+
+  .invite {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    container-type: inline-size;       /* 1cqw = 1% of the invite width */
+    background: var(--parchment);
+    box-shadow: 0 0 40px rgba(97, 13, 20, .18);
+    font-family: "Marcellus", serif;
+    text-align: center;
+    overflow: hidden;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  .invite input, .invite textarea, .invite select {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
+  .art { position: relative; }   /* all text is positioned inside the artwork */
+  .art-top { --H: var(--H-top); }
+  .art-bot { --H: var(--H-bot); }
+  .bg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-drag: none; }
+
+  /* a block placed at a design-pixel Y position */
+  .block {
+    position: absolute;
+    top: calc(var(--y) / var(--H) * 100%);
+    left: calc(var(--x0, 120) / 480 * 100%);
+    right: calc((480 - var(--x1, 360)) / 480 * 100%);
+    display: flex; flex-direction: column; align-items: center;
+  }
+
+  /* ---------- Monogram ---------- */
+  /* the monogram shape comes from assets/monogram.png (transparent PNG), painted in --accent */
+  .mono {
+    aspect-ratio: 597 / 1144;
+    background: var(--accent);
+    -webkit-mask: url("assets/monogram.png") center / contain no-repeat;
+            mask: url("assets/monogram.png") center / contain no-repeat;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero .mono { height: 17cqw; margin-top: 0; }
+  .names {
+    display: flex; align-items: center; justify-content: center; gap: .9cqw;
+    margin-top: 2.8cqw;
+    white-space: nowrap;
+  }
+  .names .person { display: flex; flex-direction: column; align-items: center; }
+  .names .first { font-family: "Great Vibes", cursive; font-size: 5.1cqw; line-height: 1.05; }
+  .names .amp   { font-family: "Great Vibes", cursive; font-size: 4.2cqw; margin-top: .3cqw; }
+  .hero .intro   { font-size: 2.65cqw; line-height: 1.25; margin-top: 5cqw; }
+  .hero .occasion{ font-size: 3.6cqw;  line-height: 1.15; margin-top: 5.5cqw; }
+  .hero .date    { font-size: 3.5cqw;  line-height: 1.35; margin-top: 5cqw; }
+  .hero .date sup { font-size: .55em; vertical-align: .75em; }
+
+  /* ---------- Save the date / countdown ---------- */
+  .sd .lead    { font-size: 3.6cqw; line-height: 1.22; }
+  .sd .forever { font-size: 4.9cqw; line-height: 1.05; margin-top: 3.2cqw; }
+  .countdown { display: flex; align-items: flex-start; justify-content: center; margin-top: 3.4cqw; }
+  .countdown .unit { display: flex; flex-direction: column; align-items: center; min-width: 11cqw; }
+  .countdown .num  { font-family: "Tenor Sans", sans-serif; font-size: 7.2cqw; line-height: 1; }
+  .countdown .colon{ font-family: "Tenor Sans", sans-serif; font-size: 6.8cqw; line-height: 1; padding: 0 .6cqw; }
+  .countdown .lbl  { font-family: "Tenor Sans", sans-serif; font-size: 1.5cqw; letter-spacing: .1em; text-transform: uppercase; margin-top: 2cqw; }
+  .countdown .unit:first-child { min-width: 6cqw; }
+  .sd .save { font-size: 4.9cqw; margin-top: 3.8cqw; }
+
+  /* ---------- Venue / date / time ---------- */
+  .icon { width: 10cqw; height: auto; color: var(--accent); }
+  .venue .place   { font-size: 4cqw; margin-top: 2cqw; }
+  .venue .address { font-size: 3.65cqw; line-height: 1.15; margin-top: 2.2cqw; }
+  .btn {
+    display: inline-block; margin-top: 1.8cqw;
+    background: var(--accent); color: var(--btn-text);
+    font-family: "Marcellus", serif; font-size: 3.9cqw; line-height: 1;
+    padding: 1.3cqw 8.5cqw 1.2cqw; border-radius: 999px; text-decoration: none;
+    transition: transform .2s ease, filter .2s ease;
+  }
+  .btn:hover { filter: brightness(1.18); }
+  .btn:active { transform: scale(.97); }
+  .venue .icon.cal   { width: 8.5cqw; margin-top: 4cqw; }
+  .venue .day        { font-size: 4.1cqw; line-height: 1.15; margin-top: 2cqw; }
+  .venue .icon.clock { width: 8.8cqw; margin-top: 4cqw; }
+  .venue .time       { font-size: 4.1cqw; margin-top: 1.8cqw; }
+
+  /* ---------- Couple photo ---------- */
+  /* Photo box in bg-bottom design pixels (480 x 712). Bottom = 502 (terrace ledge). */
+  .photo {
+    --px: 127;  --pw: 226;    /* left edge, width   */
+    --py: 228;  --ph: 274;    /* top edge,  height (bottom = 502, the terrace ledge) */
+    position: absolute;
+    left:   calc(var(--px) / 480 * 100%);
+    width:  calc(var(--pw) / 480 * 100%);
+    top:    calc(var(--py) / var(--H-bot) * 100%);
+    height: calc(var(--ph) / var(--H-bot) * 100%);
+    object-fit: contain; object-position: center bottom;
+    /* soft fade on the left/right edges so a sleeve blends smoothly */
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 4%, #000 96%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0, #000 4%, #000 96%, transparent 100%);
+  }
+
+  /* ---------- Footer monogram in the sunburst ---------- */
+  .sun {
+    position: absolute;
+    left: calc(235.5 / 480 * 100%);
+    top:  calc(612.8 / var(--H-bot) * 100%);
+    transform: translate(-50%, -50%);
+  }
+  .sun .mono { height: 15cqw; }
+
+  /* ---------- Credit footer ---------- */
+  .credit {
+    background: var(--parchment);
+    padding: 4.5cqw 4cqw 6cqw;
+    font-family: "Marcellus", serif;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .credit .made { font-size: 3.6cqw; }
+  .credit .made a { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; }
+  .credit .made a:hover { opacity: .75; }
+  .credit .heart { color: var(--accent); }
+  .credit .rights { font-size: 2.8cqw; opacity: .8; letter-spacing: .04em; }
+
+  /* ---------- Music: mute / unmute button ---------- */
+  .music-btn {
+    position: fixed; right: 16px; bottom: 16px; z-index: 999;
+    width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--accent); color: var(--btn-text);
+    box-shadow: 0 4px 14px rgba(97, 13, 20, .32);
+    transition: filter .2s ease, transform .2s ease;
+  }
+  .music-btn:hover { filter: brightness(1.18); }
+  .music-btn:active { transform: scale(.94); }
+  .music-btn svg { width: 22px; height: 22px; }
+  .music-btn .off { display: none; }
+  .music-btn.muted .on  { display: none; }
+  .music-btn.muted .off { display: block; }
+
+  /* ---------- Language toggle (EN / عربي) ---------- */
+  .lang-switch {
+    position: fixed; top: 14px; right: 14px; z-index: 999;
+    display: flex; overflow: hidden; border-radius: 999px;
+    background: rgba(97, 13, 20, .94);
+    border: 1px solid rgba(200, 168, 120, .45);
+    box-shadow: 0 4px 14px rgba(97, 13, 20, .28);
+    backdrop-filter: blur(6px);
+  }
+  .lang-switch button {
+    border: 0; cursor: pointer; background: transparent;
+    color: var(--btn-text);
+    font-family: "Tenor Sans", "Tajawal", sans-serif;
+    font-size: 11px; font-weight: 700; letter-spacing: .08em;
+    padding: 8px 13px;
+    transition: background .2s ease, color .2s ease;
+  }
+  .lang-switch button[aria-pressed="true"] {
+    background: var(--btn-text);
+    color: var(--accent);
+  }
+
+  /* ---------- Arabic / RTL typography adjustments ---------- */
+  html[lang="ar"] .invite,
+  html[lang="ar"] .credit { font-family: "Amiri", "Tajawal", serif; }
+  html[lang="ar"] .names .first,
+  html[lang="ar"] .names .amp { font-family: "Amiri", serif; font-weight: 700; }
+  html[lang="ar"] .names .first { font-size: 5.8cqw; }
+  html[lang="ar"] .names .amp   { font-size: 4.5cqw; margin-top: 0; }
+  html[lang="ar"] .hero .intro  { font-size: 3cqw; line-height: 1.45; }
+  html[lang="ar"] .hero .occasion { font-size: 4cqw; line-height: 1.3; }
+  html[lang="ar"] .hero .date   { font-size: 3.8cqw; line-height: 1.45; }
+  html[lang="ar"] .sd .lead     { font-size: 4cqw; line-height: 1.35; }
+  html[lang="ar"] .sd .forever  { font-size: 5.2cqw; line-height: 1.15; }
+  html[lang="ar"] .countdown .lbl { font-family: "Tajawal", sans-serif; font-size: 2cqw; letter-spacing: 0; }
+  html[lang="ar"] .sd .save     { font-size: 5cqw; }
+  html[lang="ar"] .venue .btn   { font-family: "Tajawal", sans-serif; font-weight: 700; }
+  html[lang="ar"] .rsvp-card    { font-family: "Tajawal", sans-serif; }
+  html[lang="ar"] .rsvp-title   { font-family: "Amiri", serif; font-weight: 700; }
+
+  /* ---------- Continuous scalloped frame across RSVP & bottom towers ---------- */
+  .scallop-flow {
+    background: var(--parchment) url("assets/rsvp-frame.webp") center top / 100% auto repeat-y;
+  }
+
+  /* ---------- RSVP Section (directly inside the scalloped invitation frame) ---------- */
+  .rsvp-wrap {
+    position: relative;
+    padding: 3.5cqw 14.5cqw 2cqw;
+    text-align: center;
+  }
+  .rsvp-divider {
+    display: flex; align-items: center; justify-content: center; gap: 2.8cqw;
+    margin: 0 auto 4cqw; width: 78%;
+    color: var(--accent);
+  }
+  .rsvp-divider::before,
+  .rsvp-divider::after {
+    content: ""; flex: 1; height: 1px;
+    background: linear-gradient(to right, transparent, rgba(97, 13, 20, .38), transparent);
+  }
+  .rsvp-divider svg { width: 4.2cqw; height: 4.2cqw; flex: 0 0 auto; }
+  .rsvp-card {
+    position: relative; z-index: 1;
+    background: transparent;
+    padding: 0;
+    text-align: center;
+  }
+  .rsvp-head { text-align: center; margin-bottom: 5cqw; }
+  .rsvp-title {
+    font-family: "Great Vibes", cursive;
+    font-size: 9.8cqw; line-height: 1.05; color: var(--accent);
+  }
+  .rsvp-sub {
+    font-family: "Marcellus", serif;
+    font-size: 3.45cqw; line-height: 1.3;
+    color: var(--ink); margin-top: 1.2cqw;
+  }
+  html[lang="ar"] .rsvp-title { font-family: "Amiri", serif; font-weight: 700; font-size: 8.6cqw; }
+  html[lang="ar"] .rsvp-sub { font-family: "Amiri", serif; font-size: 3.9cqw; }
+  .rsvp-field { margin-bottom: 4.2cqw; }
+  .rsvp-label {
+    display: block; font-size: 3.35cqw;
+    color: var(--ink); margin-bottom: 1.6cqw;
+  }
+  html[lang="ar"] .rsvp-label { font-family: "Amiri", serif; font-size: 3.8cqw; }
+  .rsvp-input, .rsvp-select, .rsvp-textarea {
+    width: 100%; border: 1px solid rgba(97, 13, 20, .3);
+    border-radius: 6px; background: rgba(255, 251, 244, .45); color: var(--ink);
+    font-family: inherit; font-size: 3.3cqw; padding: 2.3cqw 3cqw;
+    text-align: start;
+    outline: none; transition: border-color .2s ease, background .2s ease, box-shadow .2s ease;
+  }
+  .rsvp-select { text-align: center; text-align-last: center; }
+  .rsvp-input::placeholder, .rsvp-textarea::placeholder { color: rgba(66, 18, 22, .45); }
+  .rsvp-input:focus, .rsvp-select:focus, .rsvp-textarea:focus {
+    border-color: var(--accent);
+    background: rgba(255, 252, 247, .75);
+    box-shadow: 0 0 0 3px rgba(97, 13, 20, .09);
+  }
+  .rsvp-textarea { min-height: 16cqw; resize: vertical; }
+  .rsvp-radios { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4cqw; }
+  .rsvp-choice {
+    position: relative; display: flex; align-items: center; justify-content: center;
+    padding: 2cqw 2cqw; border-radius: 999px; cursor: pointer;
+    border: 1px solid rgba(97, 13, 20, .42); background: rgba(255, 251, 244, .4);
+    font-size: 3.05cqw; text-align: center; color: var(--accent);
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .rsvp-choice input { position: absolute; opacity: 0; pointer-events: none; }
+  .rsvp-choice.selected {
+    background: var(--accent); color: var(--btn-text); border-color: var(--accent);
+  }
+  .rsvp-msg-tabs {
+    display: inline-grid; grid-template-columns: 1fr 1fr; gap: 1.5cqw;
+    margin-bottom: 2.2cqw; padding: .9cqw;
+    border-radius: 999px;
+    border: 1px solid rgba(97, 13, 20, .3);
+    background: rgba(255, 251, 244, .45);
+  }
+  .rsvp-tab {
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: transparent; color: var(--accent);
+    font-family: inherit; font-size: 2.85cqw;
+    padding: 1.3cqw 4cqw;
+    transition: background .2s ease, color .2s ease;
+  }
+  .rsvp-tab[aria-selected="true"] {
+    background: var(--accent); color: var(--btn-text);
+  }
+  .rsvp-pad-toolbar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 2cqw; margin-bottom: 1.6cqw;
+  }
+  .rsvp-pad-hint {
+    font-size: 2.6cqw; color: rgba(66, 18, 22, .65);
+  }
+  .rsvp-pad-actions {
+    display: flex; align-items: center; gap: 1.6cqw;
+  }
+  .rsvp-pad-btn {
+    border: 1px solid rgba(97, 13, 20, .35); background: rgba(255, 251, 244, .55);
+    color: var(--accent); border-radius: 999px; cursor: pointer;
+    font-family: inherit; font-size: 2.55cqw; padding: .7cqw 3cqw;
+    transition: background .18s ease, opacity .18s ease;
+  }
+  .rsvp-pad-btn:hover:not(:disabled) { background: rgba(97, 13, 20, .08); }
+  .rsvp-pad-btn:disabled { opacity: .4; cursor: not-allowed; }
+  .rsvp-tab, .rsvp-pad-btn, .rsvp-choice {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .rsvp-pad {
+    display: block; width: 100%; aspect-ratio: 900 / 580; height: auto;
+    background: rgba(255, 251, 244, .55); border: 1px dashed rgba(97, 13, 20, .36);
+    border-radius: 8px; touch-action: none; cursor: crosshair;
+    -webkit-user-select: none; user-select: none;
+    -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  }
+  .rsvp-submit {
+    display: inline-block; border: 0; cursor: pointer;
+    background: var(--accent); color: var(--btn-text);
+    font-family: "Marcellus", serif; font-size: 3.9cqw; line-height: 1;
+    padding: 2.3cqw 11cqw; border-radius: 999px; margin-top: 1cqw;
+    transition: filter .2s ease, transform .2s ease;
+  }
+  html[lang="ar"] .rsvp-submit { font-family: "Tajawal", sans-serif; font-weight: 700; }
+  .rsvp-submit:hover { filter: brightness(1.15); }
+  .rsvp-submit:active { transform: scale(.97); }
+  .rsvp-submit:disabled { opacity: .65; cursor: not-allowed; }
+  .rsvp-status {
+    margin-top: 3cqw; padding: 2.2cqw 3cqw; border-radius: 8px;
+    font-size: 3.05cqw; text-align: center; display: none;
+  }
+  .rsvp-status.ok { display: block; background: rgba(227, 234, 216, .85); color: #244a20; border: 1px solid #b5c7a7; }
+  .rsvp-status.err { display: block; background: rgba(248, 226, 226, .85); color: #7a1c1c; border: 1px solid #dfb0b0; }
+  .rsvp-hidden { display: none; }
+
+  /* ---------- Photo Upload / Shared Drive QR Section ---------- */
+  .photos-wrap {
+    position: relative;
+    padding: 4.5cqw 14.5cqw 2.5cqw;
+    text-align: center;
+  }
+  .photos-icon {
+    width: 10.5cqw; height: auto;
+    color: var(--accent);
+    margin: 0 auto 2.2cqw;
+    display: block;
+  }
+  .photos-title {
+    font-family: "Great Vibes", cursive;
+    font-size: 9cqw; line-height: 1.08; color: var(--accent);
+  }
+  .photos-sub {
+    font-family: "Marcellus", serif;
+    font-size: 3.35cqw; line-height: 1.45;
+    color: var(--ink);
+    margin: 1.8cqw auto 0;
+    max-width: 62cqw;
+  }
+  html[lang="ar"] .photos-title { font-family: "Amiri", serif; font-weight: 700; font-size: 8.2cqw; }
+  html[lang="ar"] .photos-sub { font-family: "Amiri", serif; font-size: 3.75cqw; }
+  .qr-frame {
+    position: relative;
+    width: 44cqw;
+    margin: 4.4cqw auto 2.2cqw;
+    padding: 3.8cqw;
+    background: var(--paper);
+    border: 1px solid rgba(97, 13, 20, .28);
+    border-radius: 12px;
+    box-shadow: 0 6px 22px rgba(97, 13, 20, .07);
+  }
+  .qr-frame::before {
+    content: "";
+    position: absolute; inset: 1.3cqw;
+    border: 1px solid rgba(200, 168, 120, .6);
+    border-radius: 8px;
+    pointer-events: none;
+  }
+  .qr-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: block;
+  }
+  .qr-caption {
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 2.35cqw; letter-spacing: .12em; text-transform: uppercase;
+    color: rgba(66, 18, 22, .68);
+    margin-bottom: 3.6cqw;
+  }
+  html[lang="ar"] .qr-caption { font-family: "Tajawal", sans-serif; font-size: 2.9cqw; letter-spacing: 0; text-transform: none; }
+  .photos-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 2cqw;
+    background: var(--accent); color: var(--btn-text);
+    font-family: "Marcellus", serif; font-size: 3.8cqw; line-height: 1;
+    padding: 2.3cqw 8.5cqw; border-radius: 999px;
+    text-decoration: none;
+    transition: filter .2s ease, transform .2s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html[lang="ar"] .photos-btn { font-family: "Tajawal", sans-serif; font-weight: 700; }
+  .photos-btn:hover { filter: brightness(1.15); }
+  .photos-btn:active { transform: scale(.97); }
+  .photos-btn svg { width: 4cqw; height: 4cqw; flex: 0 0 auto; }
+
+  /* entrance */
+  .invite { animation: fade 1.2s ease both; }
+  @keyframes fade { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .invite { animation: none; } }
+</style>
+</head>
+<body>
+<!-- ================= MUSIC ================= -->
+<!-- The song file is assets/wedding-song.mp3. After replacing it, raise the ?v= number
+     (v=2 → v=3 …) so phones/browsers load the new song instead of a cached copy. -->
+<audio id="song" src="assets/wedding-song.mp3?v=2" loop playsinline preload="auto"></audio>
+
+<!-- Language selector (EN / عربي) -->
+<div class="lang-switch" dir="ltr" role="group" aria-label="Switch language">
+  <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+  <button type="button" data-lang-btn="ar" aria-pressed="false">عربي</button>
+</div>
+
+<!-- Mute / unmute button -->
+<button class="music-btn muted" id="musicBtn" type="button" aria-label="Play music">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z" fill="currentColor"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+</button>
+<main class="invite">
+ <div class="art art-top">
+  <img class="bg" src="assets/bg-top.webp" alt="" width="1920" height="7992">
+
+  <!-- ================= HERO ================= -->
+  <section class="block hero" style="--y:296; --x0:148; --x1:332">
+    <!-- Monogram: the shape lives in assets/monogram.png (used here and in the footer sun) -->
+    <div class="mono" role="img" aria-label="أ ف monogram"></div>
+
+    <div class="names">
+      <div class="person"><span class="first" data-i18n="names.first">Ahmed</span></div>
+      <span class="amp" data-i18n="names.and">&amp;</span>
+      <div class="person"><span class="first" data-i18n="names.second">Fatma</span></div>
+    </div>
+
+    <p class="intro" data-i18n-html="hero.intro">Together with their families<br>invite you to celebrate their</p>
+    <p class="occasion" data-i18n-html="hero.occasion">Katb Ketab<br>&amp; Mini Wedding</p>
+    <p class="date" data-i18n-html="hero.date">7<sup>th</sup> of January<br>2027</p>
+  </section>
+
+  <!-- ================= SAVE THE DATE ================= -->
+  <section class="block sd" style="--y:892; --x0:112; --x1:368">
+    <p class="lead" data-i18n-html="sd.lead">We invite you to celebrate<br>The beginning of</p>
+    <p class="forever" data-i18n-html="sd.forever">Our<br>Forever</p>
+
+    <div class="countdown" dir="ltr" aria-live="polite">
+      <div class="unit"><span class="num" id="cd-d">0</span><span class="lbl" data-i18n="count.days">Days</span></div>
+      <span class="colon">:</span>
+      <div class="unit"><span class="num" id="cd-h">00</span><span class="lbl" data-i18n="count.hours">Hours</span></div>
+      <span class="colon">:</span>
+      <div class="unit"><span class="num" id="cd-m">00</span><span class="lbl" data-i18n="count.minutes">Minutes</span></div>
+      <span class="colon">:</span>
+      <div class="unit"><span class="num" id="cd-s">00</span><span class="lbl" data-i18n="count.seconds">Seconds</span></div>
+    </div>
+
+    <p class="save" data-i18n="sd.save">Save The Date</p>
+  </section>
+
+  <!-- ================= VENUE / DATE / TIME ================= -->
+  <section class="block venue" style="--y:1565; --x0:130; --x1:350">
+    <!-- location pin with dotted path -->
+    <svg class="icon" viewBox="0 0 48 44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path d="M17 38s-8-9.2-8-15.2a8 8 0 0 1 16 0C25 28.8 17 38 17 38z" fill="currentColor" stroke="none"/>
+      <circle cx="17" cy="22.6" r="3.2" fill="#f4e3d1" stroke="none"/>
+      <path d="M22 37c6 1 14-2 10-8s-4-9 3-13 4-9 2-11" stroke-dasharray="2 2.4" stroke-linecap="round"/>
+      <circle cx="37.5" cy="4" r="1.8" fill="currentColor" stroke="none"/>
+    </svg>
+    <p class="place" data-i18n="venue.place">Ghurnata Palace</p>
+    <p class="address" data-i18n-html="venue.address">Heliopolis<br>Cairo</p>
+    <!-- Google Maps link for Ghurnata Palace, Heliopolis -->
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ghurnata+Community+Space+Heliopolis+Cairo" target="_blank" rel="noopener" data-i18n="venue.btn">Location</a>
+
+    <!-- calendar -->
+    <svg class="icon cal" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <rect x="4" y="7" width="32" height="29" rx="3"/>
+      <path d="M4 14h32M12 3v7M28 3v7"/>
+      <g fill="currentColor" stroke="none">
+        <rect x="8"  y="18" width="4" height="3"/><rect x="14" y="18" width="4" height="3"/><rect x="20" y="18" width="4" height="3"/><rect x="26" y="18" width="4" height="3"/>
+        <rect x="8"  y="23" width="4" height="3"/><rect x="14" y="23" width="4" height="3"/><rect x="20" y="23" width="4" height="3"/><rect x="26" y="23" width="4" height="3"/>
+        <rect x="8"  y="28" width="4" height="3"/><rect x="14" y="28" width="4" height="3"/><rect x="20" y="28" width="4" height="3"/><rect x="26" y="28" width="4" height="3"/>
+      </g>
+    </svg>
+    <p class="day" data-i18n-html="venue.day">07.01.2027<br>Thursday</p>
+
+    <!-- clock -->
+    <svg class="icon clock" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path d="M17 3h6M20 3v4"/>
+      <circle cx="20" cy="23" r="16"/>
+      <circle cx="20" cy="23" r="13.5" stroke-width=".8"/>
+      <path d="M20 23V13.5M20 23l-5.5 5.5" stroke-linecap="round"/>
+    </svg>
+    <p class="time" data-i18n="venue.time">6.00 pm</p>
+  </section>
+ </div>
+
+ <div class="scallop-flow">
+  <!-- ================= RSVP (before the couple towers) ================= -->
+  <section class="rsvp-wrap" aria-labelledby="rsvpHeading">
+    <div class="rsvp-divider" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z"/>
+      </svg>
+    </div>
+
+    <form class="rsvp-card" id="rsvpForm" novalidate>
+      <div class="rsvp-head">
+        <h2 class="rsvp-title" id="rsvpHeading" data-i18n="rsvp.title">RSVP</h2>
+        <p class="rsvp-sub" data-i18n="rsvp.subtitle">Kindly confirm your attendance</p>
+      </div>
+
+      <div class="rsvp-field">
+        <label class="rsvp-label" for="rsvpName" data-i18n="rsvp.nameLabel">Full Name</label>
+        <input class="rsvp-input" id="rsvpName" name="name" type="text" maxlength="100" required placeholder="Enter your name" data-i18n-placeholder="rsvp.namePlaceholder">
+      </div>
+
+      <div class="rsvp-field">
+        <span class="rsvp-label" data-i18n="rsvp.attendingLabel">Will you attend?</span>
+        <div class="rsvp-radios" role="radiogroup">
+          <label class="rsvp-choice selected" data-choice="yes">
+            <input type="radio" name="attending" value="yes" checked>
+            <span data-i18n="rsvp.yes">Yes, I'll attend</span>
+          </label>
+          <label class="rsvp-choice" data-choice="no">
+            <input type="radio" name="attending" value="no">
+            <span data-i18n="rsvp.no">Sorry, can't attend</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="rsvp-field" id="guestsField">
+        <label class="rsvp-label" for="rsvpGuests" data-i18n="rsvp.guestsLabel">Number of Guests</label>
+        <select class="rsvp-select" id="rsvpGuests" name="guests">
+          <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+          <option value="4">4</option><option value="5">5</option><option value="6">6</option>
+          <option value="7">7</option><option value="8">8</option><option value="9">9</option>
+          <option value="10">10</option>
+        </select>
+      </div>
+
+      <div class="rsvp-field">
+        <span class="rsvp-label" data-i18n="rsvp.messageLabel">Message for the Couple (Optional)</span>
+        <div class="rsvp-msg-tabs" role="tablist">
+          <button class="rsvp-tab" type="button" role="tab" id="tabWrite" aria-selected="true" data-msg-mode="write" data-i18n="rsvp.modeWrite">Write</button>
+          <button class="rsvp-tab" type="button" role="tab" id="tabDraw" aria-selected="false" data-msg-mode="draw" data-i18n="rsvp.modeDraw">Handwrite</button>
+        </div>
+
+        <div id="writePanel">
+          <textarea class="rsvp-textarea" id="rsvpMessage" name="message" maxlength="500" placeholder="Write a warm wish..." data-i18n-placeholder="rsvp.messagePlaceholder"></textarea>
+        </div>
+
+        <div id="drawPanel" class="rsvp-hidden">
+          <div class="rsvp-pad-toolbar">
+            <span class="rsvp-pad-hint" data-i18n="rsvp.drawingHint">Sign or write a note below</span>
+            <div class="rsvp-pad-actions">
+              <button class="rsvp-pad-btn" type="button" id="undoPad" disabled data-i18n="rsvp.undo">Undo</button>
+              <button class="rsvp-pad-btn" type="button" id="clearPad" disabled data-i18n="rsvp.clear">Clear</button>
+            </div>
+          </div>
+          <canvas class="rsvp-pad" id="drawPad" width="900" height="580"></canvas>
+        </div>
+      </div>
+
+      <button class="rsvp-submit" type="submit" id="rsvpSubmit" data-i18n="rsvp.submit">Send RSVP</button>
+      <div class="rsvp-status" id="rsvpStatus" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <!-- ================= SHARE PHOTOS (DRIVE LINK + QR) ================= -->
+  <section class="photos-wrap" aria-labelledby="photosHeading">
+    <div class="rsvp-divider" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2Z"/>
+      </svg>
+    </div>
+
+    <svg class="photos-icon" viewBox="0 0 48 42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 15a4 4 0 0 1 4-4h5l3-5h12l3 5h5a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4V15z"/>
+      <circle cx="24" cy="24" r="7.5"/>
+      <circle cx="24" cy="24" r="3.5" stroke-width="1.1"/>
+      <circle cx="36" cy="17" r="1.3" fill="currentColor" stroke="none"/>
+    </svg>
+
+    <h2 class="photos-title" id="photosHeading" data-i18n="photos.title">Share Your Photos</h2>
+    <p class="photos-sub" data-i18n="photos.subtitle">Captured a special moment? Upload your photos &amp; videos to our shared wedding album</p>
+
+    <div class="qr-frame">
+      <div class="qr-box" id="driveQr"></div>
+    </div>
+    <p class="qr-caption" data-i18n="photos.scan">Scan with your phone camera</p>
+
+    <a class="photos-btn" id="driveUploadBtn" href="https://drive.google.com/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="17 8 12 3 7 8"/>
+        <line x1="12" y1="3" x2="12" y2="15"/>
+      </svg>
+      <span data-i18n="photos.btn">Upload Photos</span>
+    </a>
+  </section>
+
+ <div class="art art-bot">
+  <img class="bg" src="assets/bg-bottom.webp" alt="" width="1920" height="2848">
+
+  <!-- ================= COUPLE PHOTO ================= -->
+  <img class="photo" src="assets/couple.png" alt="Ahmed and Fatma">
+
+  <!-- ================= FOOTER MONOGRAM ================= -->
+  <div class="sun">
+    <div class="mono" role="img" aria-label="أ ف monogram"></div>
+  </div>
+ </div>
+ </div>
+
+  <!-- ================= CREDIT ================= -->
+  <footer class="credit">
+    <p class="made"><span data-i18n="credit.madeBy">Made with</span> <span class="heart">&#9829;</span> <span data-i18n="credit.by">by</span>
+      <a href="https://www.instagram.com/digitiva.co?stkn=bGdoN2pkdzNhNjBw" target="_blank" rel="noopener">Digitiva</a></p>
+    <p class="rights" data-i18n="credit.rights">&copy; 2026 All rights reserved</p>
+  </footer>
+</main>
+
+<script>
+  // ===== Music: plays when the link opens =====
+  // Browsers only allow sound after the visitor interacts with the page, so we
+  // try to play right away, and if that's blocked, start on the first touch/click/key.
+  const song = document.getElementById("song");
+  const musicBtn = document.getElementById("musicBtn");
+  let userMuted = false;
+
+  const syncBtn = () => {
+    const off = song.paused || song.muted;
+    musicBtn.classList.toggle("muted", off);
+    musicBtn.setAttribute("aria-label", off ? "Play music" : "Mute music");
+  };
+  const tryPlay = () => {
+    if (userMuted || !song.paused) return;
+    song.muted = false;
+    song.play().then(syncBtn).catch(() => {});
+  };
+
+  tryPlay();                                   // attempt autoplay on load
+  window.addEventListener("load", tryPlay);
+  ["pointerdown", "touchstart", "keydown", "click"].forEach(evt =>
+    document.addEventListener(evt, e => {
+      if (musicBtn.contains(e.target)) return;   // the button handles itself
+      tryPlay();
+    }, { passive: true }));
+  song.addEventListener("play", syncBtn);
+  song.addEventListener("pause", syncBtn);
+
+  musicBtn.addEventListener("click", e => {
+    e.stopPropagation();
+    if (song.paused) { userMuted = false; song.muted = false; song.play().then(syncBtn).catch(() => {}); return; }
+    song.muted = !song.muted;
+    userMuted = song.muted;
+    syncBtn();
+  });
+</script>
+<script>
+  // ===== Countdown target: Katb Ketab & Mini Wedding date & time (Cairo time; +02:00 in January) =====
+  const WEDDING = new Date("2027-01-07T18:00:00+02:00").getTime();
+
+  const pad = n => String(n).padStart(2, "0");
+  const $ = id => document.getElementById(id);
+  function tick() {
+    let t = Math.max(0, Math.floor((WEDDING - Date.now()) / 1000));
+    const d = Math.floor(t / 86400); t %= 86400;
+    const h = Math.floor(t / 3600);  t %= 3600;
+    $("cd-d").textContent = d;
+    $("cd-h").textContent = pad(h);
+    $("cd-m").textContent = pad(Math.floor(t / 60));
+    $("cd-s").textContent = pad(t % 60);
+  }
+  tick(); setInterval(tick, 1000);
+</script>
+<script>
+  // ===== EN / AR Translation (matching amged-walaa pattern) =====
+  const TRANSLATIONS = {
+    en: {
+      "names.first": "Ahmed",
+      "names.and": "&",
+      "names.second": "Fatma",
+      "hero.intro": "Together with their families<br>invite you to celebrate their",
+      "hero.occasion": "Katb Ketab<br>&amp; Mini Wedding",
+      "hero.date": "7<sup>th</sup> of January<br>2027",
+      "sd.lead": "We invite you to celebrate<br>The beginning of",
+      "sd.forever": "Our<br>Forever",
+      "count.days": "Days",
+      "count.hours": "Hours",
+      "count.minutes": "Minutes",
+      "count.seconds": "Seconds",
+      "sd.save": "Save The Date",
+      "venue.place": "Ghurnata Palace",
+      "venue.address": "Heliopolis<br>Cairo",
+      "venue.btn": "Location",
+      "venue.day": "07.01.2027<br>Thursday",
+      "venue.time": "6.00 pm",
+      "rsvp.title": "RSVP",
+      "rsvp.subtitle": "Kindly confirm your attendance",
+      "rsvp.nameLabel": "Full Name",
+      "rsvp.namePlaceholder": "Enter your name",
+      "rsvp.attendingLabel": "Will you attend?",
+      "rsvp.yes": "Yes, I'll attend",
+      "rsvp.no": "Sorry, can't attend",
+      "rsvp.guestsLabel": "Number of Guests",
+      "rsvp.messageLabel": "Message for the Couple (Optional)",
+      "rsvp.modeWrite": "Write",
+      "rsvp.modeDraw": "Handwrite",
+      "rsvp.messagePlaceholder": "Write a warm wish...",
+      "rsvp.drawingHint": "Sign or write a note below",
+      "rsvp.undo": "Undo",
+      "rsvp.clear": "Clear",
+      "rsvp.submit": "Send RSVP",
+      "rsvp.sending": "Sending...",
+      "rsvp.nameRequired": "Please enter your name.",
+      "rsvp.successYes": "Thank you! Your attendance has been confirmed.",
+      "rsvp.successNo": "Thank you for letting us know. We'll miss you!",
+      "rsvp.error": "Could not send your RSVP right now. Please try again.",
+      "photos.title": "Share Your Photos",
+      "photos.subtitle": "Captured a special moment? Upload your photos & videos to our shared wedding album",
+      "photos.scan": "Scan with your phone camera",
+      "photos.btn": "Upload Photos",
+      "credit.madeBy": "Made with",
+      "credit.by": "by",
+      "credit.rights": "© 2026 All rights reserved",
+      "page.title": "Ahmed & Fatma",
+    },
+    ar: {
+      "names.first": "أحمد",
+      "names.and": "و",
+      "names.second": "فاطمة",
+      "hero.intro": "مع عائلتيهما<br>يتشرفان بدعوتكم لحضور",
+      "hero.occasion": "كتب كتاب<br>وحفل زفاف عائلي",
+      "hero.date": "٧ يناير<br>٢٠٢٧",
+      "sd.lead": "ندعوكم للاحتفال<br>ببداية",
+      "sd.forever": "أبديتنا<br>معاً",
+      "count.days": "أيام",
+      "count.hours": "ساعات",
+      "count.minutes": "دقائق",
+      "count.seconds": "ثوانٍ",
+      "sd.save": "احفظوا التاريخ",
+      "venue.place": "قصر غرناطة",
+      "venue.address": "مصر الجديدة<br>القاهرة",
+      "venue.btn": "الموقع",
+      "venue.day": "٧ / ١ / ٢٠٢٧<br>الخميس",
+      "venue.time": "٦:٠٠ مساءً",
+      "rsvp.title": "تأكيد الحضور",
+      "rsvp.subtitle": "يرجى تأكيد حضوركم",
+      "rsvp.nameLabel": "الاسم الكامل",
+      "rsvp.namePlaceholder": "أدخل اسمك",
+      "rsvp.attendingLabel": "هل ستحضر؟",
+      "rsvp.yes": "بكل سرور، سأحضر",
+      "rsvp.no": "أعتذر عن الحضور",
+      "rsvp.guestsLabel": "عدد الضيوف",
+      "rsvp.messageLabel": "رسالة للعروسين (اختياري)",
+      "rsvp.modeWrite": "كتابة",
+      "rsvp.modeDraw": "بخط اليد",
+      "rsvp.messagePlaceholder": "اكتب تهنئة جميلة للعروسين...",
+      "rsvp.drawingHint": "اكتب تهنئتك أو توقيعك هنا",
+      "rsvp.undo": "تراجع",
+      "rsvp.clear": "مسح",
+      "rsvp.submit": "إرسال الرد",
+      "rsvp.sending": "جاري الإرسال...",
+      "rsvp.nameRequired": "يرجى كتابة الاسم أولاً.",
+      "rsvp.successYes": "شكراً لك! تم تأكيد حضورك بنجاح.",
+      "rsvp.successNo": "شكراً لإبلاغنا، سنتمنى لو كنتم معنا!",
+      "rsvp.error": "تعذر إرسال الرد حالياً. يرجى المحاولة مرة أخرى.",
+      "photos.title": "شاركونا الذكريات",
+      "photos.subtitle": "التقطتم لحظات جميلة؟ ارفعوا صوركم وفيديوهاتكم من حفلنا إلى ألبومنا المشترك",
+      "photos.scan": "امسح الرمز بكاميرا الهاتف",
+      "photos.btn": "رفع الصور",
+      "credit.madeBy": "صُنع بحب",
+      "credit.by": "بواسطة",
+      "credit.rights": "© ٢٠٢٦ جميع الحقوق محفوظة",
+      "page.title": "أحمد و فاطمة",
+    },
+  };
+
+  let currentLang = (() => {
+    try {
+      const q = new URLSearchParams(window.location.search).get("lang");
+      if (q === "ar" || q === "en") return q;
+      return localStorage.getItem("lang") === "ar" ? "ar" : "en";
+    } catch { return "en"; }
+  })();
+
+  const applyLang = (lang) => {
+    currentLang = lang === "ar" ? "ar" : "en";
+    const dict = TRANSLATIONS[currentLang];
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+    document.title = dict["page.title"];
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const k = el.getAttribute("data-i18n");
+      if (dict[k] !== undefined) el.textContent = dict[k];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach(el => {
+      const k = el.getAttribute("data-i18n-html");
+      if (dict[k] !== undefined) el.innerHTML = dict[k];
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+      const k = el.getAttribute("data-i18n-placeholder");
+      if (dict[k] !== undefined) el.placeholder = dict[k];
+    });
+    document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang-btn") === currentLang));
+    });
+    try { localStorage.setItem("lang", currentLang); } catch {}
+  };
+
+  document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+    btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang-btn")));
+  });
+  applyLang(currentLang);
+</script>
+<script>
+  // ===== RSVP form + unified Write / Handwrite field (POST /api/rsvp) =====
+  const rsvpForm = document.getElementById("rsvpForm");
+  const guestsField = document.getElementById("guestsField");
+  const rsvpStatus = document.getElementById("rsvpStatus");
+  const rsvpSubmit = document.getElementById("rsvpSubmit");
+  const writePanel = document.getElementById("writePanel");
+  const drawPanel = document.getElementById("drawPanel");
+  const tabWrite = document.getElementById("tabWrite");
+  const tabDraw = document.getElementById("tabDraw");
+  const padCanvas = document.getElementById("drawPad");
+  const padCtx = padCanvas.getContext("2d", { willReadFrequently: true });
+  const undoBtn = document.getElementById("undoPad");
+  const clearBtn = document.getElementById("clearPad");
+
+  const STROKE_COLOR = "#610d14";
+  const STROKE_WIDTH = 5;
+  let hasInk = false, drawing = false, lastX = 0, lastY = 0;
+  let strokeHistory = [];
+
+  const applyStrokeStyle = () => {
+    padCtx.strokeStyle = STROKE_COLOR;
+    padCtx.fillStyle = STROKE_COLOR;
+    padCtx.lineWidth = STROKE_WIDTH;
+    padCtx.lineCap = "round";
+    padCtx.lineJoin = "round";
+  };
+  applyStrokeStyle();
+
+  const syncPadButtons = () => {
+    undoBtn.disabled = strokeHistory.length === 0;
+    clearBtn.disabled = !hasInk;
+  };
+
+  const pushSnapshot = () => {
+    if (strokeHistory.length >= 40) strokeHistory.shift();
+    strokeHistory.push({
+      img: padCtx.getImageData(0, 0, padCanvas.width, padCanvas.height),
+      hadInk: hasInk,
+    });
+  };
+
+  const setMsgMode = (mode) => {
+    const isDraw = mode === "draw";
+    tabWrite.setAttribute("aria-selected", String(!isDraw));
+    tabDraw.setAttribute("aria-selected", String(isDraw));
+    writePanel.classList.toggle("rsvp-hidden", isDraw);
+    drawPanel.classList.toggle("rsvp-hidden", !isDraw);
+  };
+  tabWrite.addEventListener("click", () => setMsgMode("write"));
+  tabDraw.addEventListener("click", () => setMsgMode("draw"));
+
+  const padPos = (e) => {
+    const r = padCanvas.getBoundingClientRect();
+    return [
+      (e.clientX - r.left) * (padCanvas.width / r.width),
+      (e.clientY - r.top) * (padCanvas.height / r.height),
+    ];
+  };
+
+  const drawDot = (x, y) => {
+    padCtx.beginPath();
+    padCtx.arc(x, y, STROKE_WIDTH / 2, 0, Math.PI * 2);
+    padCtx.fill();
+  };
+
+  padCanvas.addEventListener("touchstart", e => e.preventDefault(), { passive: false });
+  padCanvas.addEventListener("selectstart", e => e.preventDefault());
+  document.addEventListener("selectstart", e => { if (drawing) e.preventDefault(); });
+
+  padCanvas.addEventListener("pointerdown", e => {
+    e.preventDefault();
+    window.getSelection?.()?.removeAllRanges?.();
+    pushSnapshot();
+    drawing = true;
+    hasInk = true;
+    if (padCanvas.setPointerCapture) {
+      try { padCanvas.setPointerCapture(e.pointerId); } catch {}
+    }
+    const [x, y] = padPos(e);
+    lastX = x; lastY = y;
+    drawDot(x, y); // ensures taps / Arabic & English dots always render cleanly
+    syncPadButtons();
+  });
+
+  padCanvas.addEventListener("pointermove", e => {
+    if (!drawing) return;
+    e.preventDefault();
+    const events = typeof e.getCoalescedEvents === "function" && e.getCoalescedEvents().length
+      ? e.getCoalescedEvents()
+      : [e];
+    for (const ev of events) {
+      const [x, y] = padPos(ev);
+      padCtx.beginPath();
+      padCtx.moveTo(lastX, lastY);
+      padCtx.lineTo(x, y);
+      padCtx.stroke();
+      lastX = x; lastY = y;
+    }
+  });
+
+  const endStroke = () => {
+    if (!drawing) return;
+    drawing = false;
+    syncPadButtons();
+  };
+  padCanvas.addEventListener("pointerup", endStroke);
+  padCanvas.addEventListener("pointercancel", endStroke);
+
+  undoBtn.addEventListener("click", () => {
+    const prev = strokeHistory.pop();
+    if (!prev) return;
+    padCtx.putImageData(prev.img, 0, 0);
+    hasInk = prev.hadInk;
+    syncPadButtons();
+  });
+
+  clearBtn.addEventListener("click", () => {
+    if (!hasInk) return;
+    pushSnapshot();
+    padCtx.clearRect(0, 0, padCanvas.width, padCanvas.height);
+    hasInk = false;
+    syncPadButtons();
+  });
+
+  const resetPad = () => {
+    padCtx.clearRect(0, 0, padCanvas.width, padCanvas.height);
+    strokeHistory = [];
+    hasInk = false;
+    syncPadButtons();
+  };
+
+  document.querySelectorAll(".rsvp-choice").forEach(label => {
+    label.addEventListener("click", () => {
+      document.querySelectorAll(".rsvp-choice").forEach(l => l.classList.remove("selected"));
+      label.classList.add("selected");
+      const val = label.querySelector("input").value;
+      guestsField.classList.toggle("rsvp-hidden", val === "no");
+    });
+  });
+
+  rsvpForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const dict = TRANSLATIONS[currentLang];
+    const name = document.getElementById("rsvpName").value.trim();
+    const attending = rsvpForm.querySelector('input[name="attending"]:checked').value;
+    const guests = attending === "yes" ? Number(document.getElementById("rsvpGuests").value) : 0;
+    const message = document.getElementById("rsvpMessage").value.trim();
+
+    rsvpStatus.className = "rsvp-status";
+    if (!name) {
+      rsvpStatus.textContent = dict["rsvp.nameRequired"];
+      rsvpStatus.classList.add("err");
+      document.getElementById("rsvpName").focus();
+      return;
+    }
+
+    rsvpSubmit.disabled = true;
+    rsvpSubmit.textContent = dict["rsvp.sending"];
+    try {
+      const payload = { name, attending, guests, message };
+      if (hasInk) payload.drawing = padCanvas.toDataURL("image/png");
+      const res = await fetch("/api/rsvp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error("Request failed");
+      rsvpStatus.textContent = attending === "yes" ? dict["rsvp.successYes"] : dict["rsvp.successNo"];
+      rsvpStatus.classList.add("ok");
+      rsvpForm.reset();
+      document.querySelector('.rsvp-choice[data-choice="yes"]').click();
+      resetPad();
+      setMsgMode("write");
+    } catch {
+      rsvpStatus.textContent = dict["rsvp.error"];
+      rsvpStatus.classList.add("err");
+    } finally {
+      rsvpSubmit.disabled = false;
+      rsvpSubmit.textContent = dict["rsvp.submit"];
+    }
+  });
+</script>
+<script src="assets/qr.js"></script>
+<script>
+  // ===== Shared Google Drive Photo Album Link + QR Code =====
+  // Paste your Google Drive shared folder URL below; both the button and QR code update automatically.
+  const DRIVE_UPLOAD_URL = "https://drive.google.com/";
+
+  const driveBtn = document.getElementById("driveUploadBtn");
+  const driveQr = document.getElementById("driveQr");
+  if (driveBtn) driveBtn.href = DRIVE_UPLOAD_URL;
+  if (driveQr && typeof window.renderQrSvg === "function") {
+    window.renderQrSvg(driveQr, DRIVE_UPLOAD_URL, "#610d14");
+  }
+</script>
+</body>
+</html>
