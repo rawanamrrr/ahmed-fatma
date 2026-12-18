@@ -3,9 +3,9 @@
   "configurations": [
     {
       "name": "invite",
-      "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "5500"],
-      "port": 5500
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "server"],
+      "port": 3001
     }
   ]
 }
