@@ -4,24 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ahmed &amp; Fatma</title>
-<meta name="description" content="You're invited to the Katb Ketab & Mini Wedding of Ahmed & Fatma — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
+<meta name="description" content="You're invited to the wedding of Ahmed & Fatma — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
 <link rel="canonical" href="https://ahmed-fatma.digitivaa.com/">
 
 <!-- ===== Link preview (WhatsApp, Facebook, Instagram, iMessage, X…) ===== -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ahmed-fatma.digitivaa.com/">
 <meta property="og:site_name" content="Ahmed &amp; Fatma">
-<meta property="og:title" content="You're Invited 💍 Ahmed &amp; Fatma's Katb Ketab &amp; Mini Wedding">
-<meta property="og:description" content="Join us to celebrate our Katb Ketab & Mini Wedding — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
+<meta property="og:title" content="You're Invited 💍 Ahmed &amp; Fatma's Wedding">
+<meta property="og:description" content="Join us to celebrate our wedding — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
 <meta property="og:image" content="https://ahmed-fatma.digitivaa.com/assets/preview.jpeg">
 <meta property="og:image:secure_url" content="https://ahmed-fatma.digitivaa.com/assets/preview.jpeg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1056">
 <meta property="og:image:height" content="1600">
-<meta property="og:image:alt" content="Ahmed &amp; Fatma Katb Ketab &amp; Mini Wedding invitation">
+<meta property="og:image:alt" content="Ahmed &amp; Fatma wedding invitation">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="You're Invited 💍 Ahmed &amp; Fatma's Katb Ketab &amp; Mini Wedding">
-<meta name="twitter:description" content="Join us to celebrate our Katb Ketab & Mini Wedding — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
+<meta name="twitter:title" content="You're Invited 💍 Ahmed &amp; Fatma's Wedding">
+<meta name="twitter:description" content="Join us to celebrate our wedding — Thursday, 7 January 2027 at 6:00 PM, Ghurnata Palace, Heliopolis, Cairo.">
 <meta name="twitter:image" content="https://ahmed-fatma.digitivaa.com/assets/preview.jpeg">
 <meta name="theme-color" content="#f4e3d1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -133,6 +133,7 @@
   .btn:active { transform: scale(.97); }
   .venue .icon.cal   { width: 8.5cqw; margin-top: 4cqw; }
   .venue .day        { font-size: 4.1cqw; line-height: 1.15; margin-top: 2cqw; }
+  .venue .day .dot   { margin: 0 .16em; }   /* space between the date numbers */
   .venue .icon.clock { width: 8.8cqw; margin-top: 4cqw; }
   .venue .time       { font-size: 4.1cqw; margin-top: 1.8cqw; }
 
@@ -227,6 +228,7 @@
   html[lang="ar"] .sd .forever  { font-size: 5.2cqw; line-height: 1.15; }
   html[lang="ar"] .countdown .lbl { font-family: "Tajawal", sans-serif; font-size: 2cqw; letter-spacing: 0; }
   html[lang="ar"] .sd .save     { font-size: 5cqw; }
+  html[lang="ar"] .venue        { margin-top: -1.9cqw; }   /* taller in Arabic: keeps it centred */
   html[lang="ar"] .venue .btn   { font-family: "Tajawal", sans-serif; font-weight: 700; }
   html[lang="ar"] .rsvp-card    { font-family: "Tajawal", sans-serif; }
   html[lang="ar"] .rsvp-title   { font-family: "Amiri", serif; font-weight: 700; }
@@ -475,7 +477,7 @@
     </div>
 
     <p class="intro" data-i18n-html="hero.intro">Together with their families<br>invite you to celebrate their</p>
-    <p class="occasion" data-i18n-html="hero.occasion">Katb Ketab<br>&amp; Mini Wedding</p>
+    <p class="occasion" data-i18n-html="hero.occasion">Wedding</p>
     <p class="date" data-i18n-html="hero.date">7<sup>th</sup> of January<br>2027</p>
   </section>
 
@@ -498,7 +500,7 @@
   </section>
 
   <!-- ================= VENUE / DATE / TIME ================= -->
-  <section class="block venue" style="--y:1565; --x0:130; --x1:350">
+  <section class="block venue" style="--y:1605; --x0:130; --x1:350">
     <!-- location pin with dotted path -->
     <svg class="icon" viewBox="0 0 48 44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
       <path d="M17 38s-8-9.2-8-15.2a8 8 0 0 1 16 0C25 28.8 17 38 17 38z" fill="currentColor" stroke="none"/>
@@ -521,7 +523,7 @@
         <rect x="8"  y="28" width="4" height="3"/><rect x="14" y="28" width="4" height="3"/><rect x="20" y="28" width="4" height="3"/><rect x="26" y="28" width="4" height="3"/>
       </g>
     </svg>
-    <p class="day" data-i18n-html="venue.day">07.01.2027<br>Thursday</p>
+    <p class="day" data-i18n-html="venue.day">7<span class='dot'>.</span>1<span class='dot'>.</span>2027<br>Thursday</p>
 
     <!-- clock -->
     <svg class="icon clock" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
@@ -675,7 +677,7 @@
     </div>
     <p class="qr-caption" data-i18n="photos.scan">Scan with your phone camera</p>
 
-    <a class="photos-btn" id="driveUploadBtn" href="https://drive.google.com/" target="_blank" rel="noopener">
+    <a class="photos-btn" id="driveUploadBtn" href="https://drive.google.com/drive/folders/1zqomnB4wZyBYF0dwCAjul3J-1LMrDleH" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
         <polyline points="17 8 12 3 7 8"/>
@@ -710,15 +712,24 @@
   (function () {
     var root = document.documentElement;
     function reveal() { root.classList.remove("wait-bg"); }
-    function imgReady(src) {
+    // Resolves when the picture has really loaded; a dropped download is retried.
+    function imgReady(img, src) {
       return new Promise(function (done) {
-        var img = new Image();
-        img.onload = img.onerror = function () {
-          if (img.decode) img.decode().then(done, done); else done();
-        };
-        img.src = src;
+        var tries = 0, waiting = false;
+        // a half-downloaded picture can claim to be loaded; decode() catches that
+        function ok() { if (img.decode) img.decode().then(done, retry); else done(); }
+        function retry() {
+          if (waiting || ++tries > 5) return; // the 8s limit below still reveals the page
+          waiting = true;
+          setTimeout(function () { waiting = false; img.src = src + "?retry=" + tries; }, 300 * tries);
+        }
+        img.addEventListener("load", ok);
+        img.addEventListener("error", retry);
+        if (!img.getAttribute("src")) img.src = src;
+        else if (img.complete) { if (img.naturalWidth) ok(); else retry(); }
       });
     }
+    function pageImg(src) { return imgReady(document.querySelector('img[src="' + src + '"]'), src); }
     // Arabic letters live in separate font files that the browser only fetches
     // when Arabic text first appears, which made the language switch flash a
     // fallback font. Fetch them now, in the background, so the switch is instant.
@@ -735,12 +746,13 @@
       startsArabic = q ? q === "ar" : localStorage.getItem("lang") === "ar";
     } catch (e) {}
     var waits = [
-      imgReady("assets/bg-top.webp"),
-      imgReady("assets/bg-bottom.webp"),
-      imgReady("assets/rsvp-frame.webp"),
+      pageImg("assets/bg-top.webp"),
+      pageImg("assets/bg-bottom.webp"),
+      imgReady(new Image(), "assets/rsvp-frame.webp"),
       document.fonts ? document.fonts.ready : Promise.resolve(),
       startsArabic ? window.arabicFontsReady : Promise.resolve()
     ];
+    pageImg("assets/couple.png"); // retried too, but not worth waiting for
     Promise.all(waits).then(reveal);
     setTimeout(reveal, 8000); // never leave the page blank on a very slow connection
   })();
@@ -784,7 +796,7 @@
   });
 </script>
 <script>
-  // ===== Countdown target: Katb Ketab & Mini Wedding date & time (Cairo time; +02:00 in January) =====
+  // ===== Countdown target: Wedding date & time (Cairo time; +02:00 in January) =====
   const WEDDING = new Date("2027-01-07T18:00:00+02:00").getTime();
 
   const pad = n => String(n).padStart(2, "0");
@@ -808,7 +820,7 @@
       "names.and": "&",
       "names.second": "Fatma",
       "hero.intro": "Together with their families<br>invite you to celebrate their",
-      "hero.occasion": "Katb Ketab<br>&amp; Mini Wedding",
+      "hero.occasion": "Wedding",
       "hero.date": "7<sup>th</sup> of January<br>2027",
       "sd.lead": "We invite you to celebrate<br>The beginning of",
       "sd.forever": "Our<br>Forever",
@@ -820,7 +832,7 @@
       "venue.place": "Ghurnata Palace",
       "venue.address": "Heliopolis<br>Cairo",
       "venue.btn": "Location",
-      "venue.day": "07.01.2027<br>Thursday",
+      "venue.day": "7<span class='dot'>.</span>1<span class='dot'>.</span>2027<br>Thursday",
       "venue.time": "6.00 pm",
       "rsvp.title": "RSVP",
       "rsvp.subtitle": "Kindly confirm your attendance",
@@ -857,7 +869,7 @@
       "names.and": "و",
       "names.second": "فاطمة",
       "hero.intro": "مع عائلتيهما<br>يتشرفان بدعوتكم لحضور",
-      "hero.occasion": "كتب كتاب<br>وحفل زفاف عائلي",
+      "hero.occasion": "حفل زفافهما",
       "hero.date": "٧ يناير<br>٢٠٢٧",
       "sd.lead": "ندعوكم للاحتفال<br>ببداية",
       "sd.forever": "أبديتنا<br>معاً",
@@ -1134,7 +1146,7 @@
 <script>
   // ===== Shared Google Drive Photo Album Link + QR Code =====
   // Paste your Google Drive shared folder URL below; both the button and QR code update automatically.
-  const DRIVE_UPLOAD_URL = "https://drive.google.com/";
+  const DRIVE_UPLOAD_URL = "https://drive.google.com/drive/folders/1zqomnB4wZyBYF0dwCAjul3J-1LMrDleH";
 
   const driveBtn = document.getElementById("driveUploadBtn");
   const driveQr = document.getElementById("driveQr");
